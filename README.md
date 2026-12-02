@@ -20,8 +20,11 @@ Sou Túlio Abreu Mendes de Assis, estudante de Técnico em Informática para Int
 
 ## Acesse o portfolio
 
-[![Acessar o site do MEU PORTFÓLIO](https://img.shields.io/badge/Acessar%20o%20site-Mundo%20SENAI-5b3df5?style=for-the-badge)](https://tulioom.github.io/portfolio/)
-
+<p align="center">
+  <a href="https://github.com/tulioom/portfolio">
+    <img src="https://img.shields.io/badge/✦%20VISITAR%20MEU%20PORTFÓLIO-6C3BFF?style=for-the-badge&labelColor=111111" alt="Visitar meu portfólio">
+  </a>
+</p>
 ## Objetivo
 
 Este portfólio é um espaço para reunir meus trabalhos e acompanhar meu aprendizado ao longo do curso.
